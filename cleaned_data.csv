@@ -1,0 +1,7 @@
+Name,Email,Phone,Company,Status
+John Doe,john@email.com,08123456789,PT ABC,Active
+Jane Smith,jane.smith@email.com,6281234567899,PT XYZ,Active
+Bob Johnson,bob@company.com,Not Provided,Unknown,Pending
+Alice Wong,alice@test.com,08199887766,CV Testing,Active
+Charlie Brown,Not Provided,Not Provided,Company D,Not Provided
+David Lee,david@email.com,628112233445,PT Test Inc,Active

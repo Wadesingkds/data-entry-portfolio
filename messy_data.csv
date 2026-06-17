@@ -1,0 +1,7 @@
+Name,Email,Phone,Company,Status
+John Doe,john@email.com,08123456789,PT ABC,active
+jane smith,JANE.SMITH@EMAIL.COM,+62-812-3456-789,pt xyz,Active
+Bob,bob@company,invalid,,"pending"
+Alice Wong,alice@test.com,08199887766,CV Testing,ACTIVE
+charlie,,,Company D,
+David Lee,david@email.com,+62 811 2233 4455,PT. Test Inc,active
